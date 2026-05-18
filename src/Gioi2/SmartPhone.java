@@ -1,0 +1,28 @@
+package Gioi2;
+
+public class SmartPhone extends Device implements Connectable,Chargeable{
+
+    public SmartPhone(int id, String name) {
+        super(id, name);
+    }
+
+    @Override
+    public void turnOn() {
+        System.out.println("SmartPhone is turning on");
+    }
+
+    @Override
+    public void turnOff() {
+        System.out.println("SmartPhone is turning off");
+    }
+
+    @Override
+    public void charge() {
+        System.out.println("SmartPhone is charging");
+    }
+
+    @Override
+    public void connectWifi() {
+        System.out.println("SmartPhone is connecting to wifi");
+    }
+}
